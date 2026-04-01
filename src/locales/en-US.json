@@ -1,0 +1,301 @@
+{
+  "nav": {
+    "planning": "Planning",
+    "analysis": "Analysis",
+    "learning": "Learning",
+    "projects": "Projects",
+    "login": "Login",
+    "register": "Register"
+  },
+  "auth": {
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "confirm_password": "Confirm password"
+    },
+    "validation": {
+      "email": "Please enter a valid email address",
+      "password_min": "Password must be at least 8 characters",
+      "password_mismatch": "Passwords do not match"
+    },
+    "errors": {
+      "invalid_login_credentials": "Invalid email or password",
+      "user_already_exists": "This email is already registered. Please log in.",
+      "weak_password": "Password is too weak. Please use a stronger password.",
+      "refresh_failed": "Session expired. Please log in again.",
+      "network": "Network error. Please try again.",
+      "unknown": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Login",
+      "subtitle": "Continue with your account",
+      "submit": "Login",
+      "no_account": "No account?",
+      "to_register": "Sign up"
+    },
+    "register": {
+      "title": "Sign up",
+      "subtitle": "Create a new account",
+      "success_login": "Sign up successful. Please log in.",
+      "submit": "Sign up",
+      "have_account": "Already have an account?",
+      "to_login": "Log in"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 ResearchCompass. All rights reserved."
+  },
+  "home": {
+    "title": "Your Intelligent Research Assistant",
+    "subtitle": "From idea to paper, ResearchCompass accompanies you every step of the research journey.",
+    "start": "Start Exploring"
+  },
+  "planning": {
+    "title": "Research Planning Assistant",
+    "step1": "Paradigm Selection",
+    "step2": "Idea Exploration",
+    "step3": "Direction Selection",
+    "step4": "Question Co-construction",
+    "back": "Back",
+    "paradigm": {
+      "title": "Step 1: Select Paradigm & Enter Initial Idea",
+      "ideaLabel": "Your Initial Research Idea",
+      "ideaHelp": "You can enter any phenomenon, question, or theoretical interest. AI will provide personalized guidance based on it.",
+      "ideaPlaceholder": "e.g., I noticed students are watching TikTok in class...",
+      "start": "Start Exploration",
+      "quantitative": {
+        "title": "Quantitative",
+        "desc": "Systematic empirical investigation of phenomena via statistical, mathematical techniques.",
+        "f1": "Objectivity",
+        "f2": "Large Sample",
+        "f3": "Statistical Analysis",
+        "f4": "Hypothesis Testing"
+      },
+      "qualitative": {
+        "title": "Qualitative",
+        "desc": "Deep understanding of social phenomena through non-numerical data.",
+        "f1": "Subjective Meaning",
+        "f2": "Small Sample",
+        "f3": "Inductive Analysis",
+        "f4": "Theory Building"
+      },
+      "mixed": {
+        "title": "Mixed Methods",
+        "desc": "Combines quantitative and qualitative methods for comprehensive understanding.",
+        "f1": "Triangulation",
+        "f2": "Complementary",
+        "f3": "Multiple Perspectives",
+        "f4": "Comprehensive"
+      }
+    },
+    "exploration": {
+      "title": "💡 Idea Exploration",
+      "desc": "Describe your initial idea, and I'll help clarify research elements through questions.",
+      "placeholder_empty": "e.g., I want to study social media usage and anxiety...",
+      "placeholder_reply": "Type your answer...",
+      "reset": "Reset Chat",
+      "skip": "Skip Guide",
+      "proceed_ready": "Ready for Direction Selection",
+      "proceed_skip": "Skip to Direction Selection"
+    },
+    "dashboard": {
+      "title": "Progress",
+      "complete": "Complete",
+      "ready": "Ready",
+      "continue": "Exploring",
+      "subjects": "Subjects",
+      "variables": "Variables",
+      "context": "Context",
+      "purpose": "Purpose",
+      "pending": "Pending"
+    },
+    "direction": {
+      "title": "🧭 Direction Selection",
+      "desc": "I've drafted some directions. Click a card to select, or give feedback below.",
+      "placeholder": "e.g., I want to include 'gender differences' analysis...",
+      "feedback_var": "Variables Unsuitable",
+      "feedback_method": "Method Too Hard",
+      "feedback_interest": "Not Interested",
+      "loading": "Generating directions...",
+      "core_vars": "Core Variables:",
+      "methods": "Methods:",
+      "confirm": "Confirm & Refine Question",
+      "regenerate": "Regenerate",
+      "regenerate_prompt": "Please regenerate 3 research directions based on our current context, and try to make them different from before.",
+      "favorite": "Favorite",
+      "unfavorite": "Unfavorite"
+    },
+    "question": {
+      "ai_title": "Research Assistant",
+      "editor_title": "Core Research Question",
+      "check_quality": "Check Quality",
+      "main_question": "Main Research Question",
+      "placeholder": "Edit your research question here...",
+    "tip": "Tip: A good RQ includes",
+    "tip_subjects": "Subjects",
+    "tip_vars": "Variables",
+    "tip_relation": "Relationship",
+    "save": "Save & Create Project",
+    "context_summary": "Current Context:",
+    "paradigm": "Paradigm:",
+    "direction": "Direction:",
+    "subjects": "Subjects:"
+  },
+  "chat": {
+    "placeholder": "Type your thoughts...",
+    "thinking": "Thinking..."
+  },
+  "analysis_workflow": {
+    "title": "Quantitative Analysis Workspace",
+    "back": "Back to Selection",
+    "current_project": "Current Project:",
+    "data_source": "Data Source",
+    "uploaded": "Loaded {{count}} rows",
+    "reupload": "Re-upload",
+    "overview": "Data Overview",
+    "total_samples": "Total Samples:",
+    "total_vars": "Total Variables:",
+    "waiting_upload": "Waiting for upload...",
+    "upload_hint": "Please upload your data file on the left to start the analysis wizard"
+  },
+  "file_upload": {
+    "drag_drop": "Click or drag to upload data file",
+    "support_formats": "Supports CSV, Excel (XLSX, XLS) formats"
+  }
+},
+  "analysis": {
+    "title": "Select Analysis Paradigm",
+    "subtitle": "ResearchCompass supports both quantitative and qualitative paths. Choose the tool that fits your design.",
+    "back": "Back to Selection",
+    "current_project": "Current Project:",
+    "enter_workspace": "Enter Workspace",
+    "researchNotes": "Research Notes & AI",
+    "teacherMode": "Teaching Mode: Replay On",
+    "studentMode": "Learning Assistant On",
+    "memos": "Memos",
+    "timeline": "Timeline",
+    "newMemo": "New Memo",
+    "noMemos": "No memos yet",
+    "createFirst": "Create the first one",
+    "untitled": "Untitled",
+    "emptyContent": "No content...",
+    "timelineEmpty": "No analysis history yet",
+    "selectMemo": "Select or create a memo",
+    "memoTitlePlaceholder": "Memo title...",
+    "lastSaved": "Last saved",
+    "memoContentPlaceholder": "Write your thoughts here, or drag text from the left into this memo...",
+    "dragDropHint": "Drag text here to reference",
+    "chatWelcome": "Hi! I'm your research assistant. Ask me about codes, memos, or research methods.",
+    "modeGuide": "Guided",
+    "modeSuggest": "Suggested",
+    "modeFree": "Free chat",
+    "modeTeach": "Teaching",
+    "insertToMemo": "Insert into memo",
+    "chatPlaceholder": "Type a question...",
+    "aiError": "Sorry, I can't answer right now.",
+    "learningAssistant": "Learning Assistant",
+    "openAssistant": "Open Learning Assistant",
+    "dailyTasks": "Suggested tasks today",
+    "whyThis": "Why this suggestion?",
+    "conceptGuide": "Concept guide",
+    "quantitative": {
+      "title": "Quantitative Analysis",
+      "desc": "Statistical analysis for numerical data. Includes descriptive stats, correlation, regression, T-tests, ANOVA. Supports CSV/Excel import and visualization."
+    },
+    "qualitative": {
+      "title": "Qualitative Analysis",
+      "desc": "Deep analysis for non-numerical data like interviews and observations. Provides open coding, theme generation, and grounded theory tools. Supports multi-format text import."
+    }
+  },
+  "learning": {
+    "title": "Learning Center",
+    "subtitle": "Curated research methods guides and academic resources to help you overcome challenges.",
+    "community": {
+      "title": "Need More Help?",
+      "desc": "Join our academic community to exchange ideas with more researchers.",
+      "join": "Join Community"
+    },
+    "categories": {
+      "methods": "Research Methods",
+      "videos": "Video Tutorials",
+      "writing": "Academic Writing"
+    },
+    "resourceTypes": {
+      "video": "Video",
+      "guide": "Guide",
+      "article": "Article",
+      "template": "Template"
+    },
+    "resources": {
+      "methods": {
+        "quant_intro": "Introduction to Quantitative Research Methods",
+        "qual_interview": "Qualitative Research: In-depth Interviewing",
+        "mixed_strategy": "Mixed-Methods Design Strategies"
+      },
+      "videos": {
+        "spss_intro": "SPSS Basics for Data Analysis",
+        "paper_structure": "Academic Paper Structure Explained",
+        "lit_review": "How to Write a High-Quality Literature Review"
+      },
+      "writing": {
+        "apa_7": "APA Citation Guide (7th Edition)",
+        "structure": "Academic Writing Structure",
+        "common_mistakes": "Common Academic Writing Pitfalls"
+      }
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "Manage all your research projects, track progress and results.",
+    "create": "New Project",
+    "empty": {
+      "title": "No Projects Yet",
+      "desc": "Click the button above to start your research journey."
+    },
+    "status": {
+      "completed": "Completed",
+      "analyzing": "Analyzing",
+      "data_collection": "Data Collection",
+      "designing": "Designing",
+      "writing": "Writing",
+      "planning": "Planning",
+      "progress": "In Progress"
+    },
+    "delete_confirm": "Are you sure you want to delete this project? All analysis history will be lost.",
+    "modal": {
+      "title": "Start Your Research Project",
+      "subtitle": "Choose your starting point",
+      "from_scratch": {
+        "title": "Plan from Scratch",
+        "desc": "Guide you through paradigm selection, idea input, direction generation to question refinement."
+      },
+      "existing": {
+        "title": "Existing Foundation",
+        "desc": "Quickly enter existing project info (abstract, questions, progress) and jump to the relevant stage."
+      }
+    },
+    "quick_entry": {
+      "title": "Quick Entry",
+      "abstract": "Abstract (Paste for Smart Extract)",
+      "placeholder_abstract": "Paste your abstract here...",
+      "smart_extract": "Smart Extract",
+      "name": "Project Name",
+      "paradigm": "Paradigm",
+      "questions": "Research Questions (One per line)",
+      "status": "Current Status",
+      "cancel": "Cancel",
+      "create": "Create & Start",
+      "alert_extract": "Key info extracted from abstract. Please verify and supplement.",
+      "alert_name": "Please enter project name",
+      "options": {
+        "quantitative": "Quantitative",
+        "qualitative": "Qualitative",
+        "mixed": "Mixed",
+        "planning": "Planning (Start Fresh)",
+        "data_collection": "Data Collection (Designed)",
+        "analyzing": "Analyzing (Have Data)",
+        "writing": "Writing (Have Results)"
+      }
+    }
+  }
+}
